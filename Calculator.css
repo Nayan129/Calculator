@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  height: 75%;
+  width: 45%;
+  background-color: #f5f5fe;
+  margin: 4rem;
+  border: 2px solid black;
+  border-radius: 0.7rem;
+  position: fixed;
+}
+input {
+  text-align: end;
+  padding-right: 1rem;
+  height: 3.8rem;
+  width: 85%;
+  margin: 1.3rem;
+  background: #1e4680;
+  color: #f9f9fb;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 2rem;
+  font-weight: 500;
+}
+#btn {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.buttons {
+  height: 20%;
+  width: 17%;
+  border-radius: 0.3rem;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.8rem;
+  margin: 0.5rem;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.btn-color0 {
+  background: linear-gradient(to bottom right, #fb8384, #ee8b221d, #feb362);
+  color: black;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.btn-color {
+  background: linear-gradient(to bottom right, #3442c2, #ee8b221d, #6d55ad);
+  color: black;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.btn0 {
+  width: 35%;
+}
+.btn-color3 {
+  background: linear-gradient(to bottom right, #d455c3, #ee8b221d, #f55c7d);
+  width: 35%;
+  text-align: center;
+  color: black;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  #main {
+    width: 60%;
+    margin: 2rem auto;
+  }
+
+  input {
+    width: 90%;
+    font-size: 1.6rem;
+  }
+
+  .buttons {
+    width: 20%;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #main {
+    width: 80%;
+    height: auto;
+    margin: 2rem auto;
+    padding-bottom: 2rem;
+  }
+
+  input {
+    width: 90%;
+    height: 3rem;
+    font-size: 1.4rem;
+  }
+
+  .buttons {
+    width: 22%;
+    font-size: 0.95rem;
+    margin: 0.4rem;
+    padding: 0.7rem;
+  }
+
+  .btn0,
+  .btn-color3 {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  #main {
+    width: 95%;
+    margin: 1rem auto;
+    height: auto;
+  }
+
+  input {
+    width: 90%;
+    font-size: 1.2rem;
+    height: 2.8rem;
+  }
+
+  #btn {
+    gap: 0.3rem;
+  }
+
+  .buttons {
+    width: 22%;
+    font-size: 0.9rem;
+    padding: 0.6rem;
+    border-radius: 0.3rem;
+  }
+
+  .btn0,
+  .btn-color3 {
+    width: 46%;
+  }
+}
